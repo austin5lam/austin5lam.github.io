@@ -21,21 +21,25 @@ The artifact in this ePortfolio is an Android weight-tracking application that I
 ## Code Review
 
 This code review examines my original Android weight-tracking
-application developed in CS 360: Mobile Architecture and Design.
+application developed in CS 360: Mobile Architecture and Programming.
 The video discusses the application's existing functionality, 
 areas for improvement, and my planned enhancements in software 
 engineering, algorithms and data structures, and databases.
 
 [Watch Code Review](https://youtu.be/WfYM01w1_LQ)
 
+---
+
 ## Original Artifact
 
 The original artifact is an Android weight-tracking application
-developed in CS 360: Mobile Architecture and Design. The application
-allows users to create an account, record their daily weight and set
+developed in CS 360: Mobile Architecture and Programming. The application
+allows users to create an account, record their daily weight, and set
 a goal weight using an SQLite database.
 
 [Download Original Artifact](WeightTrackingApp_Original.zip)
+
+---
 
 ## Enhancement One: Software Design and Engineering
 
@@ -47,15 +51,19 @@ validation.
 
 [Download Enhancement One](WeightTrackingApp_EnhancementOne.zip)
 
+---
+
 ## Enhancement Two: Algorithms and Data Structures
 
-This enhancement adds algorithms for analyzing weight the users weight
-trends, predicting the time needed to reach a goal weight, tracking
-logging streaks, and identifying the users milestones.
+This enhancement adds algorithms for analyzing users' 
+weight trends, predicting the time needed to reach a goal weight, 
+tracking logging streaks, and identifying progress milestones.
 
 [View Enhancement Narrative](enhancement-two.html)
 
 [Download Enhancement Two](WeightTrackingApp_EnhancementTwo.zip)
+
+---
 
 ## Enhancement Three: Databases
 
