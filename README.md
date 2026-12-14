@@ -39,6 +39,8 @@ This enhancement adds algorithms for analyzing weight the users weight
 trends, predicting the time needed to reach a goal weight, tracking
 logging streaks, and identifying the users milestones.
 
+[View Enhancement Narrative](enhancement-two.html)
+
 [Download Enhancement Two](WeightTrackingApp_EnhancementTwo.zip)
 
 ## Enhancement Three: Databases
