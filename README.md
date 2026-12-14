@@ -29,6 +29,8 @@ This enhancement focuses on improving the application's user interface,
 functionality, weight data visualization, goal tracking, and input 
 validation.
 
+[View Enhancement Narrative](enhancement-one.html)
+
 [Download Enhancement One](WeightTrackingApp_EnhancementOne.zip)
 
 ## Enhancement Two: Algorithms and Data Structures
