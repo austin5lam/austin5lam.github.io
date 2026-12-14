@@ -49,4 +49,6 @@ This enhancement focuses on improving database structure, password
 security, user-specific data management, database indexing, date
 filtering, and CSV export for sharing.
 
+[View Enhancement Narrative](enhancement-three.html)
+
 [Download Enhancement Three](WeightTrackingApp_EnhancementThree.zip)
