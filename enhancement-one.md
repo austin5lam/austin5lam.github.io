@@ -1,3 +1,5 @@
+# Enhancement One: Software Design and Engineering
+
 ## Narrative
 
 The artifact I selected for all three of my enhancements is a weight-tracking Android application that I originally developed in CS 360. The application allows users to record their daily weight, set a goal weight, and view their previous entries. I chose this project for my ePortfolio because it was one of the more complete applications that I built from scratch, and it gave me an opportunity to build on something I had already created. It also demonstrates my experience working with Java, Android Studio, and SQLite databases.
